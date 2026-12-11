@@ -13,7 +13,7 @@ down to the hardware.
 | Project | What it is | Stack |
 |---|---|---|
 | [**MetricsOne**](https://github.com/EdouardDidier/MetricsOne) | Formula 1 data analysis platform built on a distributed Rust architecture, with end-to-end tracing across HTTP, RabbitMQ and gRPC | Rust · gRPC · RabbitMQ · PostgreSQL · Next.js · Docker · OpenTelemetry |
-| [**TheLook Data Platform**](https://github.com/EdouardDidier/thelook-data-platform) | End-to-end data platform on Google Cloud with an AI-written weekly business review. Le Wagon final project (team of 4): I built ingestion, orchestration and the Terraform deployment | Python · Airflow · dbt · BigQuery · Terraform · Cloud Run |
+| [**TheLookAI**](https://github.com/EdouardDidier/TheLookAI) | End-to-end data platform on Google Cloud with an AI-written weekly business review. Le Wagon final project (team of 4): I built ingestion, orchestration and the Terraform deployment | Python · Airflow · dbt · BigQuery · Terraform · Cloud Run |
 | [**ZedGameBoy**](https://github.com/EdouardDidier/ZedGameBoy) | Game Boy emulator: full SM83 CPU instruction set, validated against Blargg's and Mooneye test ROMs | C++ |
 | [**ZedChessEngine**](https://github.com/EdouardDidier/ZedChessEngine) | Chess engine playing at ~1500 Elo: Negamax with alpha-beta pruning, transposition table, Zobrist hashing, multithreading | C++ · SDL2 |
 | [**3DGameEngine**](https://github.com/EdouardDidier/3DGameEngine) | Real-time 3D rendering engine with model loading, animation and shader-based lighting | Java · OpenGL · GLSL |
