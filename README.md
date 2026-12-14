@@ -71,3 +71,7 @@ down to the hardware.
 
 I use Neovim, by the way. I even wrote a small plugin for it:
 [stopwatch.nvim](https://github.com/EdouardDidier/stopwatch.nvim).
+
+## 🧩 Problem solving
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/Zeddydy?theme=catppuccinMocha&font=Inter)
